@@ -1,0 +1,35 @@
+{
+  "components": {
+    "x-1891682-demo-component": {
+      "innerComponents": [],
+      "uiBuilder": {
+        "associatedTypes": [
+          "global.core",
+          "global.landing-page"
+        ],
+        "label": "Demo component",
+        "tileIcon": "./tile-icon/generic-tile-icon.svg",
+        "description": "Demonstração de como criar componentes customizados",
+        "category": "primitives"
+      },
+      "properties": [
+        {
+          "name": "label",
+          "label": "Label",
+          "fieldType": "string"
+        }
+      ],
+      "actions": [
+        {
+          "name": "button_clicked",
+          "label": "Evento quando clicar",
+          "description": "Quando o botão for clicado, fazer algo",
+          "action": "EVENT_BUTTON_CLICKED",
+          "payload": []
+        }
+
+      ]
+    }
+  },
+  "scopeName": "x_1891682_global_3"
+}
